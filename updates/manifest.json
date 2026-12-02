@@ -9,7 +9,7 @@
     "title":  "Update required",
     "message":  "A new launcher build must be installed before you can play.",
     "notes":  "Gameserver resilience: retries the local server if Erbium AVs during world init on a cold launch, keeps the server at normal priority while it boots, cleans up stale launcher stubs, and forces a server UE log (logs\\server-ue.log) for crash diagnosis.",
-    "published":  "2026-12-02T05:07:19.0397017Z",
+    "published":  "2026-12-02T05:08:43.6131428Z",
     "files":  [
                   {
                       "target":  "app",
@@ -23,8 +23,8 @@
                       "target":  "app",
                       "name":  "ProjectNostalgia.dll",
                       "url":  "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.01.3/ProjectNostalgia.dll.pn",
-                      "sha256":  "367788F1059F0864A5C9BFC75C96982803471F59308BAA9CCEB3931EBB891F61",
-                      "size":  96114688,
+                      "sha256":  "E953F227AFE7D0990246209F8B8ECE9AAB1890A80513B78D08775747981B0327",
+                      "size":  96119296,
                       "encrypted":  true
                   },
                   {
