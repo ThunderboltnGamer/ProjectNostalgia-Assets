@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "2026.12.22.22",
+  "version": "2026.12.22.23",
   "channel": "stable",
   "type": "mandatory",
   "severity": "mandatory",
@@ -8,8 +8,8 @@
   "minVersion": "",
   "title": "Update required",
   "message": "A new launcher build must be installed before you can play.",
-  "notes": "22 Dec 2026 (hotfix 2): restores the working redirect DLLs (Starfall.dll / Tellurium.dll). Update 2026.12.22.21 replaced the newer embedded redirect DLLs with stale copies from the December 2 release, so older builds (e.g. 4.5) stopped being redirected and tried to sign in to Epic directly, showing \"e-mail and/or password are incorrect\". Also includes the 14.60 ConfigureServicePermissions crash fix from 2026.12.22.21.",
-  "published": "2026-12-23T04:57:58.09Z",
+  "notes": "22 Dec 2026 (hotfix 3): the game client is now launched with -httpproxy pointing at the local bridge, so 4.5 (and other builds) reach the local backend on the very first login attempt instead of racing the redirect and escaping to real Epic (\"e-mail and/or password are incorrect\"). Also: pn-relay is shut down when ProjectNostalgia exits instead of being left running.",
+  "published": "2026-12-23T05:39:28.045Z",
   "files": [
     {
       "target": "app",
@@ -110,9 +110,9 @@
     {
       "target": "app",
       "name": "ProjectNostalgia.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/ProjectNostalgia.dll.pn",
-      "sha256": "10B2979176DD588B4415E5FAC7E6BEDCD843BDC92C44C204255E23C3D4D1F84A",
-      "size": 116455424,
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.23/ProjectNostalgia.dll.pn",
+      "sha256": "5C6DFBC7E5033B1D3AA1AB39C595547EC077DA1B119ADFE99A74918EFDA4855B",
+      "size": 116455936,
       "encrypted": true
     },
     {
