@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "2026.12.22.20",
+  "version": "2026.12.22.21",
   "channel": "stable",
   "type": "mandatory",
   "severity": "mandatory",
@@ -8,13 +8,13 @@
   "minVersion": "",
   "title": "Update required",
   "message": "A new launcher build must be installed before you can play.",
-  "notes": "22 Dec 2026: new Extreme bot tier (bots edit windows/archways in their own walls, spray through a player's wall and crouch-walk in, ramp rush, +0.08s builds), NaN-free launcher close (X now always exits), and the Hard/Extreme rebalance (Hard = elite, Extreme = elite + new behaviours). Extreme is a launcher-side preset; the backend still stores hard.",
-  "published": "2026-12-23T03:09:20.989Z",
+  "notes": "22 Dec 2026 (hotfix): fixes the Season 4 / 14.60 startup crash. Core detected the wrong calling convention for FortMcpServiceConfig::ConfigureServicePermissions on 14.60 and dereferenced a null FMcpServiceConfig at +0xA8 (Core!ConfigureServicePermissionsWithoutInstanceName, FortMcpConfig.cpp:37). The detour now tells the 3- and 4-argument forms apart from its arguments. Includes the Extreme bot tier from 2026.12.22.20.",
+  "published": "2026-12-23T04:03:41.229Z",
   "files": [
     {
       "target": "app",
       "name": "CommunityToolkit.Mvvm.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/CommunityToolkit.Mvvm.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/CommunityToolkit.Mvvm.dll.pn",
       "sha256": "19B2144FED9600D58A742A5A4A5FD7B10D4D0D2C2E79F5D8019307CF5657044F",
       "size": 146760,
       "encrypted": true
@@ -22,7 +22,7 @@
     {
       "target": "app",
       "name": "Core.Launcher.Hosting.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/Core.Launcher.Hosting.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/Core.Launcher.Hosting.dll.pn",
       "sha256": "10E5680EBA3AD3413604B344E6A0E0F9C4A755AAA1409B518A05F866E8C54E7F",
       "size": 645120,
       "encrypted": true
@@ -30,7 +30,7 @@
     {
       "target": "app",
       "name": "CoreLauncherUI.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/CoreLauncherUI.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/CoreLauncherUI.dll.pn",
       "sha256": "CFE44A8520F0A8A1AD7090640A7348C222AEAC9C587F6CF21CAA59DE73235828",
       "size": 435712,
       "encrypted": true
@@ -38,7 +38,7 @@
     {
       "target": "app",
       "name": "NAudio.Asio.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/NAudio.Asio.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/NAudio.Asio.dll.pn",
       "sha256": "CA03780217139B37F7F5B6921D59DEFB8D24988315B16B167A77FA88CAA7D00F",
       "size": 34304,
       "encrypted": true
@@ -46,7 +46,7 @@
     {
       "target": "app",
       "name": "NAudio.Core.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/NAudio.Core.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/NAudio.Core.dll.pn",
       "sha256": "FCF493FC47A2F478A65303886B975FBDBF714CBB1F2D79F7FCE97E4BB16B01A8",
       "size": 187904,
       "encrypted": true
@@ -54,7 +54,7 @@
     {
       "target": "app",
       "name": "NAudio.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/NAudio.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/NAudio.dll.pn",
       "sha256": "C001E49D31497F608B14066B0F10304C0CCB7E3B9DF9D5FEC5CF3196F92961B8",
       "size": 7680,
       "encrypted": true
@@ -62,7 +62,7 @@
     {
       "target": "app",
       "name": "NAudio.Midi.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/NAudio.Midi.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/NAudio.Midi.dll.pn",
       "sha256": "F246E29921797B173B54229685E997A11F9CC388FA1E589C212328ABD7A94EBE",
       "size": 46592,
       "encrypted": true
@@ -70,7 +70,7 @@
     {
       "target": "app",
       "name": "NAudio.Wasapi.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/NAudio.Wasapi.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/NAudio.Wasapi.dll.pn",
       "sha256": "618EF0E49D64E7A66DFE64BBF6AE81705B9D9683D8A9F321E5C3024D666BDF82",
       "size": 179200,
       "encrypted": true
@@ -78,7 +78,7 @@
     {
       "target": "app",
       "name": "NAudio.WinForms.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/NAudio.WinForms.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/NAudio.WinForms.dll.pn",
       "sha256": "B313F530227FD31FC2B6FA74547F4C8A964CDE7696C07624DFC19B693FE9C468",
       "size": 34304,
       "encrypted": true
@@ -86,7 +86,7 @@
     {
       "target": "app",
       "name": "NAudio.WinMM.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/NAudio.WinMM.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/NAudio.WinMM.dll.pn",
       "sha256": "749A01EBBB5EDD8B1A03C5263B04DE6ACADECF52E4CC84D7412BC6E93F180958",
       "size": 57344,
       "encrypted": true
@@ -94,7 +94,7 @@
     {
       "target": "app",
       "name": "Newtonsoft.Json.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/Newtonsoft.Json.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/Newtonsoft.Json.dll.pn",
       "sha256": "A28C251DFE36D881E9E2462E171441B8B0EC156FE3F452602C9149B1B9EFE05B",
       "size": 723368,
       "encrypted": true
@@ -102,7 +102,7 @@
     {
       "target": "app",
       "name": "ProjectNostalgia.deps.json",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/ProjectNostalgia.deps.json.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/ProjectNostalgia.deps.json.pn",
       "sha256": "DF258EDAE3A53566D4094C28551F1967C6FB11E54CCF6B89A0BCEEF56DED5009",
       "size": 8456,
       "encrypted": true
@@ -110,15 +110,15 @@
     {
       "target": "app",
       "name": "ProjectNostalgia.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/ProjectNostalgia.dll.pn",
-      "sha256": "D40221FBDCDD674496B067CE6AFD560ACD21862927788A34A6EDE75CA1531BE1",
-      "size": 116455936,
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/ProjectNostalgia.dll.pn",
+      "sha256": "10B2979176DD588B4415E5FAC7E6BEDCD843BDC92C44C204255E23C3D4D1F84A",
+      "size": 116455424,
       "encrypted": true
     },
     {
       "target": "app",
       "name": "ProjectNostalgia.exe",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/ProjectNostalgia.exe.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/ProjectNostalgia.exe.pn",
       "sha256": "5E1F34ACEA4B24E8DCEFFCD9EAF6493FA32AB1D744EE32B4D7EC3E82E5EEE92B",
       "size": 158720,
       "encrypted": true
@@ -126,7 +126,7 @@
     {
       "target": "app",
       "name": "ProjectNostalgia.runtimeconfig.json",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/ProjectNostalgia.runtimeconfig.json.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/ProjectNostalgia.runtimeconfig.json.pn",
       "sha256": "71FD51A803E4280A53550C03596E145E1796716EDC2EDF14F28B6E3E11E47AAD",
       "size": 629,
       "encrypted": true
@@ -134,7 +134,7 @@
     {
       "target": "app",
       "name": "System.Drawing.Common.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/System.Drawing.Common.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/System.Drawing.Common.dll.pn",
       "sha256": "3A1930CA208D3078F241DF1C7C42C2F803DF2C5B8357527DA6059B23A1FA76A7",
       "size": 611088,
       "encrypted": true
@@ -142,7 +142,7 @@
     {
       "target": "app",
       "name": "System.Management.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.20/System.Management.dll.pn",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/System.Management.dll.pn",
       "sha256": "B2D6E7E991DC9EF154B29F4966F04FD8ED4EBB2C1D1242EA1D5F3E90F8AE5143",
       "size": 311984,
       "encrypted": true
