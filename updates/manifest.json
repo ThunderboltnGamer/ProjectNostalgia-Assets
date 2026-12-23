@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "2026.12.22.24",
+  "version": "2026.12.22.25",
   "channel": "stable",
   "type": "mandatory",
   "severity": "mandatory",
@@ -8,8 +8,8 @@
   "minVersion": "",
   "title": "Update required",
   "message": "A new launcher build must be installed before you can play.",
-  "notes": "Extreme Core update: aggressive high-skill mining and building, 900-material reserve, faster ramp rush and bunker play, faster crouch/jump evasions and strafing, and immediate close-range bot engagements. Unified Core DLL pair included. Old Core DLL pair backed up before deployment.",
-  "published": "2026-12-23T06:39:58.160Z",
+  "notes": "Hardcore Extreme combat: sustained assault and SMG sprays, faster wall edits and breach pushes, six-piece ramp rushes with walls and roof, stronger close-range commitment, and sub-second defensive build cycles. Previous Core pair backed up.",
+  "published": "2026-12-23T07:11:37.563Z",
   "files": [
     {
       "target": "app",
@@ -110,9 +110,9 @@
     {
       "target": "app",
       "name": "ProjectNostalgia.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.24/ProjectNostalgia.dll.pn",
-      "sha256": "93D1961A9C0691125825705E4E3DA47A426AB7D5AEFAEAD7BA0588616A5DE52F",
-      "size": 129697280,
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.25/ProjectNostalgia.dll.pn",
+      "sha256": "357A7C22668BD2030C97AAD7DC0CF9F1C8C788AEEA693FA456A072CC2D87DF6F",
+      "size": 142940160,
       "encrypted": true
     },
     {
