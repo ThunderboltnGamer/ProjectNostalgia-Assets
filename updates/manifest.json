@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "2026.12.22.21",
+  "version": "2026.12.22.22",
   "channel": "stable",
   "type": "mandatory",
   "severity": "mandatory",
@@ -8,8 +8,8 @@
   "minVersion": "",
   "title": "Update required",
   "message": "A new launcher build must be installed before you can play.",
-  "notes": "22 Dec 2026 (hotfix): fixes the Season 4 / 14.60 startup crash. Core detected the wrong calling convention for FortMcpServiceConfig::ConfigureServicePermissions on 14.60 and dereferenced a null FMcpServiceConfig at +0xA8 (Core!ConfigureServicePermissionsWithoutInstanceName, FortMcpConfig.cpp:37). The detour now tells the 3- and 4-argument forms apart from its arguments. Includes the Extreme bot tier from 2026.12.22.20.",
-  "published": "2026-12-23T04:03:41.229Z",
+  "notes": "22 Dec 2026 (hotfix 2): restores the working redirect DLLs (Starfall.dll / Tellurium.dll). Update 2026.12.22.21 replaced the newer embedded redirect DLLs with stale copies from the December 2 release, so older builds (e.g. 4.5) stopped being redirected and tried to sign in to Epic directly, showing \"e-mail and/or password are incorrect\". Also includes the 14.60 ConfigureServicePermissions crash fix from 2026.12.22.21.",
+  "published": "2026-12-23T04:57:58.09Z",
   "files": [
     {
       "target": "app",
@@ -150,17 +150,25 @@
     {
       "target": "dlls",
       "name": "Starfall.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.02.13/Starfall.dll.pn",
-      "sha256": "F71E164A0F6F6D88FBB99D6039D1F155DBC67EFBD2914D03AF71A04971924E2D",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/Starfall.dll.pn",
+      "sha256": "D3C26FB4CE0AE3298D4913FE0FE27AD0400BDB781F6E75CBF2CD3B1D39CF2938",
       "size": 47104,
       "encrypted": true
     },
     {
       "target": "dlls",
       "name": "Tellurium.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.02.13/Tellurium.dll.pn",
-      "sha256": "F71E164A0F6F6D88FBB99D6039D1F155DBC67EFBD2914D03AF71A04971924E2D",
-      "size": 47104,
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.22.21/Tellurium.dll.pn",
+      "sha256": "2BC41DD8C91DEDF3D6DBDA40EA4B5BF405B70535A3D44C2834D08A500F34893A",
+      "size": 48128,
+      "encrypted": true
+    },
+    {
+      "target": "erbium",
+      "name": "Erbium.dll",
+      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.02.13/Erbium.dll.pn",
+      "sha256": "89BDF89CC86FBF6C3A29BD37DECC2A48AAA1DC26932FF13B307E5F8293EC4B8F",
+      "size": 4333056,
       "encrypted": true
     },
     {
@@ -177,14 +185,6 @@
       "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.02.13/MemoryLeakFix.dll.pn",
       "sha256": "09678B68E73EEB4463E3B442E0982EBA7FF08B07DF0614B12A02ED4C9F17FB7A",
       "size": 13824,
-      "encrypted": true
-    },
-    {
-      "target": "erbium",
-      "name": "Erbium.dll",
-      "url": "https://github.com/ThunderboltnGamer/ProjectNostalgia-Assets/releases/download/launcher-2026.12.02.13/Erbium.dll.pn",
-      "sha256": "89BDF89CC86FBF6C3A29BD37DECC2A48AAA1DC26932FF13B307E5F8293EC4B8F",
-      "size": 4333056,
       "encrypted": true
     }
   ]
